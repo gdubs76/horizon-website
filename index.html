@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Horizon | Load, Stress and Spike Testing for Growing Tech Companies</title>
+  <meta name="description" content="Horizon runs fixed-price load, stress and spike testing for SaaS, fintech and e-commerce teams. Banking-grade rigor, results in two weeks, scripts your team keeps." />
+  <meta property="og:title" content="Horizon | Performance testing before your launch" />
+  <meta property="og:description" content="Your next launch will be load-tested. By us, or by your customers." />
+  <meta property="og:image" content="./assets/hero.webp" />
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=zodiak@400,500,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="./assets/hero.webp" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b1426'/%3E%3Cpath d='M5 20h22' stroke='%23f0913a' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M17 18l5-11' stroke='%23f4efe6' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./base.css" />
+  <link rel="stylesheet" href="./style.css" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ProfessionalService","name":"Horizon","description":"Fixed-price load, stress and spike testing and performance audits for mid-market tech companies.","areaServed":"US","address":{"@type":"PostalAddress","addressLocality":"Melbourne","addressRegion":"FL","addressCountry":"US"}}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" data-nav>
+    <div class="nav__inner wrap">
+      <a class="wordmark" href="#top" aria-label="Horizon home">
+        <svg class="wordmark__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 21h26" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" class="wordmark__line"/><path d="M17 18.5l5.5-12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <span>Horizon</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav__links" role="list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#demo">Demo</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--accent btn--sm" href="#book" data-book>Book a call</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <img class="hero__img" src="./assets/hero.webp" alt="A rocket climbing above a calm ocean horizon at dawn on Florida's Space Coast" width="1672" height="941" />
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="hero__content wrap">
+        <p class="eyebrow eyebrow--light">Performance testing for SaaS, fintech and e-commerce</p>
+        <h1 class="hero__title">Your next launch will be load-tested. <span>By us, or by your customers.</span></h1>
+        <p class="hero__sub">Banking-grade load, stress and spike testing for growing tech companies. Fixed price, a clear answer in two weeks, and test scripts your team keeps.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--accent" href="#book" data-book>Book a discovery call</a>
+          <a class="btn btn--ghost" href="#demo">See a sample report</a>
+        </div>
+        <ul class="hero__facts" role="list">
+          <li><strong>2 weeks</strong><span>Typical Load Test Sprint</span></li>
+          <li><strong>Fixed price</strong><span>No hourly surprises</span></li>
+          <li><strong>Your scripts</strong><span>Handed over in your repo</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- STAKES -->
+    <section class="stakes" aria-labelledby="stakes-title">
+      <div class="wrap stakes__grid">
+        <div>
+          <p class="eyebrow">Why test before launch day</p>
+          <h2 id="stakes-title" class="h2">Peak traffic finds the weak spot. The only question is who finds it first.</h2>
+        </div>
+        <div class="stakes__stats">
+          <div class="stat">
+            <p class="stat__num mono">$300k+</p>
+            <p class="stat__label">Hourly cost of downtime reported by more than 90% of mid-size and large firms (<a href="https://itic-corp.com/itic-2024-hourly-cost-of-downtime-report/" target="_blank" rel="noopener noreferrer">ITIC 2024</a>)</p>
+          </div>
+          <div class="stat">
+            <p class="stat__num mono">~$15k</p>
+            <p class="stat__label">Average cost per minute of downtime for large organizations (<a href="https://gatling.io/blog/the-cost-of-downtime" target="_blank" rel="noopener noreferrer">Splunk research, via Gatling</a>)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Services</p>
+          <h2 id="services-title" class="h2">Four ways to find your breaking point before it finds you</h2>
+        </div>
+        <div class="services__grid">
+          <article class="svc svc--wide reveal">
+            <p class="svc__tag mono">01 / Load</p>
+            <h3 class="svc__title">Load testing</h3>
+            <p class="svc__q">"Do we meet our SLAs at expected and projected peak load?"</p>
+            <p>A workload model built from your production analytics, then ramp and sustained tests at 1.5x to 2x projected peak. You get p50 to p99 latency, throughput, error rate and saturation for every critical journey, with a clear pass or fail against your SLOs.</p>
+          </article>
+          <article class="svc reveal">
+            <p class="svc__tag mono">02 / Stress</p>
+            <h3 class="svc__title">Stress and breakpoint testing</h3>
+            <p class="svc__q">"Where does it break, and does it recover?"</p>
+            <p>Step-load past peak until failure or a safety ceiling. We name the first component to fail, how it fails, and how long recovery takes.</p>
+          </article>
+          <article class="svc reveal">
+            <p class="svc__tag mono">03 / Spike</p>
+            <h3 class="svc__title">Spike and autoscaling validation</h3>
+            <p class="svc__q">"Can we absorb a sudden 10x surge?"</p>
+            <p>Launch-day and campaign surges, repeated spikes and scale-down. We measure time-to-scale, cold starts, rate limits and queue backpressure.</p>
+          </article>
+          <article class="svc svc--feature reveal">
+            <div>
+              <p class="svc__tag mono">04 / Audit</p>
+              <h3 class="svc__title">End-to-end performance audit</h3>
+              <p class="svc__q">"What is slowing us down across the whole stack, and what should we fix first?"</p>
+              <p>A four to six week diagnosis across frontend, APIs, services, database, caching and infrastructure. It ends with a 12 to 24 month capacity model, cost-efficiency findings and a prioritized remediation roadmap.</p>
+            </div>
+            <ul class="tools" role="list" aria-label="Tools we use">
+              <li>k6</li><li>JMeter</li><li>Gatling</li><li>Locust</li><li>Grafana</li><li>Prometheus</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO -->
+    <section class="demo" id="demo" aria-labelledby="demo-title">
+      <div class="wrap">
+        <div class="demo__head">
+          <div>
+            <p class="eyebrow eyebrow--light">Demo</p>
+            <h2 id="demo-title" class="h2">What you get at the end of a test</h2>
+            <p class="demo__intro">An interactive look at a sample findings report. Pick a test type to see what we measure and what the readout tells you.</p>
+          </div>
+          <div class="demo__ctas">
+            <a class="btn btn--accent" href="#book" data-demo-book>Book a live demo</a>
+            <a class="btn btn--ghost" href="#" data-demo-video hidden target="_blank" rel="noopener noreferrer">Watch the walkthrough</a>
+          </div>
+        </div>
+
+        <div class="report" data-report>
+          <div class="report__bar">
+            <div class="tabs" role="tablist" aria-label="Test type">
+              <button role="tab" aria-selected="true" data-scenario="load" id="tab-load">Load</button>
+              <button role="tab" aria-selected="false" data-scenario="stress" id="tab-stress">Stress</button>
+              <button role="tab" aria-selected="false" data-scenario="spike" id="tab-spike">Spike</button>
+            </div>
+            <p class="report__meta mono">Sample report · Demo checkout API · Synthetic data</p>
+          </div>
+          <div class="report__body">
+            <div class="report__chart">
+              <p class="report__chart-title" data-chart-title>p95 latency and error rate as virtual users ramp to 2x peak</p>
+              <div class="chart-box"><canvas id="chart" aria-label="Sample test results chart" role="img"></canvas></div>
+            </div>
+            <aside class="report__side" aria-live="polite">
+              <p class="verdict" data-verdict>PASS</p>
+              <dl class="kpis" data-kpis></dl>
+              <div class="finding">
+                <p class="finding__label mono">Key finding</p>
+                <p data-finding></p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALCULATOR -->
+    <section class="calc" aria-labelledby="calc-title">
+      <div class="wrap calc__grid">
+        <div>
+          <p class="eyebrow">Downtime math</p>
+          <h2 id="calc-title" class="h2">What would one bad launch day cost you?</h2>
+          <p class="muted">Enter your own numbers. Most teams find a single hour of outage costs more than a full Launch Readiness Bundle.</p>
+        </div>
+        <form class="calc__form" data-calc onsubmit="return false">
+          <label>
+            <span>Revenue that flows through your app per hour at peak</span>
+            <span class="input-wrap"><span class="mono">$</span><input type="number" inputmode="numeric" min="0" step="1000" value="40000" data-rev /></span>
+          </label>
+          <label>
+            <span>Hours of outage or severe slowdown</span>
+            <span class="input-wrap"><input type="number" inputmode="decimal" min="0" step="0.5" value="2" data-hours /><span class="mono">hrs</span></span>
+          </label>
+          <label>
+            <span>Engineers pulled into the incident</span>
+            <span class="input-wrap"><input type="number" inputmode="numeric" min="0" step="1" value="6" data-eng /><span class="mono">ppl</span></span>
+          </label>
+          <div class="calc__result">
+            <p class="calc__label">Estimated direct cost</p>
+            <p class="calc__num mono" data-cost>$85,400</p>
+            <p class="calc__compare" data-compare>That is about 4.1x the top price of a Launch Readiness Bundle.</p>
+            <p class="calc__note">Lost revenue plus engineer time for the incident and about four hours of follow-up each, at $150 per hour. It leaves out churn, SLA credits and reputation damage.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing" id="pricing" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Pricing</p>
+          <h2 id="pricing-title" class="h2">Fixed-price packages. You know the cost before we start.</h2>
+          <p class="muted">Every package includes a kickoff, a written test plan, scripts in your repo, an executive summary, a technical findings report and a readout call.</p>
+        </div>
+
+        <div class="entry reveal">
+          <div>
+            <p class="entry__tag mono">Start here</p>
+            <h3 class="entry__title">Performance Risk Assessment</h3>
+            <p>Architecture review, traffic analysis, one smoke-load test and a prioritized risk list in 3 to 5 days. The fee is credited toward any package you sign within 30 days.</p>
+          </div>
+          <div class="entry__price">
+            <p class="price mono">$1,500</p>
+            <p class="price__unit">flat</p>
+            <a class="btn btn--dark" href="#book" data-book>Book an assessment</a>
+          </div>
+        </div>
+
+        <div class="plans">
+          <article class="plan reveal">
+            <h3 class="plan__name">Load Test Sprint</h3>
+            <p class="plan__q">Do we meet our SLAs at peak?</p>
+            <p class="price mono">$5,500<span> to $8,500</span></p>
+            <p class="plan__dur">1 to 2 weeks</p>
+            <ul role="list" class="checks">
+              <li>Up to 5 critical journeys or 10 API endpoints</li>
+              <li>Workload model from production data</li>
+              <li>Baseline, ramp and sustained load at 1.5x to 2x peak</li>
+              <li>SLA pass or fail per journey, top 5 fixes</li>
+            </ul>
+            <a class="btn btn--outline" href="#book" data-book>Book a call</a>
+          </article>
+
+          <article class="plan plan--featured reveal">
+            <p class="plan__badge mono">Recommended before a launch</p>
+            <h3 class="plan__name">Launch Readiness Bundle</h3>
+            <p class="plan__q">Go or no-go evidence before launch, migration or peak season.</p>
+            <p class="price mono">$14,000<span> to $19,500</span></p>
+            <p class="plan__dur">3 to 4 weeks · about 15% off a la carte</p>
+            <ul role="list" class="checks">
+              <li>Load, stress-to-break and spike testing together</li>
+              <li>Breakpoint chart and first failing component</li>
+              <li>Autoscaling and recovery behavior measured</li>
+              <li>Capacity headroom statement for leadership</li>
+            </ul>
+            <a class="btn btn--accent" href="#book" data-book>Book a call</a>
+          </article>
+
+          <article class="plan reveal">
+            <h3 class="plan__name">End-to-End Performance Audit</h3>
+            <p class="plan__q">What is slow across the whole stack, and what do we fix first?</p>
+            <p class="price mono">$18,000<span> to $32,000</span></p>
+            <p class="plan__dur">4 to 6 weeks</p>
+            <ul role="list" class="checks">
+              <li>Load, stress, spike and soak with live profiling</li>
+              <li>Root-cause analysis and re-test after fixes</li>
+              <li>12 to 24 month capacity model</li>
+              <li>Remediation roadmap and executive readout</li>
+            </ul>
+            <a class="btn btn--outline" href="#book" data-book>Book a call</a>
+          </article>
+        </div>
+
+        <div class="alacarte reveal">
+          <h3 class="alacarte__title">Individual tests and add-ons</h3>
+          <table class="ratecard">
+            <caption class="sr-only">Individual tests and add-ons</caption>
+            <thead><tr><th scope="col">Package</th><th scope="col">Duration</th><th scope="col">Price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Stress and Breakpoint Test</th><td>1.5 to 2 weeks</td><td class="mono">$6,500 to $9,500</td></tr>
+              <tr><th scope="row">Spike and Autoscaling Validation</th><td>1 to 2 weeks</td><td class="mono">$6,000 to $9,000</td></tr>
+              <tr><th scope="row">Soak and endurance add-on</th><td>+3 to 5 days</td><td class="mono">+$2,500 to $3,500</td></tr>
+              <tr><th scope="row">Team enablement workshop (k6 or JMeter)</th><td>1 to 2 days</td><td class="mono">$3,000 to $6,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="retainers reveal">
+          <div class="retainers__intro">
+            <h3 class="alacarte__title">Performance retainers</h3>
+            <p class="muted">Ongoing regression testing, CI performance gates, pre-release tests and on-call advice. Billed monthly, 3-month minimum.</p>
+          </div>
+          <ul class="tiers" role="list">
+            <li><p class="tiers__name">Essentials</p><p class="price mono">$3,500<span>/mo</span></p><p class="muted">20 hours</p></li>
+            <li><p class="tiers__name">Growth</p><p class="price mono">$6,500<span>/mo</span></p><p class="muted">40 hours</p></li>
+            <li><p class="tiers__name">Continuous</p><p class="price mono">$9,500<span>/mo</span></p><p class="muted">60 hours plus CI gates</p></li>
+          </ul>
+        </div>
+        <p class="pricing__foot muted">Final price depends on the number of journeys, protocols, environment readiness and target load. You get a fixed quote after the discovery call.</p>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process" id="process" aria-labelledby="process-title">
+      <div class="wrap process__grid">
+        <figure class="process__img">
+          <img src="./assets/desk.webp" alt="A laptop showing latency curves beside a notebook of capacity calculations at night" width="1200" height="900" loading="lazy" decoding="async" />
+        </figure>
+        <div>
+          <p class="eyebrow">How a two-week sprint runs</p>
+          <h2 id="process-title" class="h2">From kickoff to readout in 14 days</h2>
+          <ol class="steps" role="list">
+            <li><span class="steps__day mono">Day 1</span><div><h3>Kickoff and SLOs</h3><p>We agree on journeys, targets and the rules of engagement, so nobody's production gets an unplanned surprise.</p></div></li>
+            <li><span class="steps__day mono">Days 2 to 6</span><div><h3>Model and script</h3><p>A workload model from your real traffic, then version-controlled scripts in the tool your team already knows.</p></div></li>
+            <li><span class="steps__day mono">Days 7 to 9</span><div><h3>Test under watch</h3><p>Baseline, then target load with live monitoring and profiling. You see results as they come in.</p></div></li>
+            <li><span class="steps__day mono">Days 10 to 14</span><div><h3>Report and readout</h3><p>An executive summary in business-risk language, a technical report, and a recommended next 90 days.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" aria-labelledby="about-title">
+      <div class="wrap about__inner">
+        <p class="eyebrow">Who runs your test</p>
+        <h2 id="about-title" class="h2">Built where peak-day failures were not an option</h2>
+        <p class="about__lead">Horizon is led by Gregory Wesson, a performance engineer who planned capacity and kept banking systems performing under real load. You work directly with the senior engineer who scopes, runs and explains your test, not a junior team.</p>
+        <p class="about__lead">Based on Florida's Space Coast, where every launch gets a countdown, and working with teams across the US.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq__grid">
+        <div>
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title" class="h2">Common questions</h2>
+        </div>
+        <div class="faq__list">
+          <details>
+            <summary>Will testing take down production?</summary>
+            <p>Not by surprise. We test in a production-like environment by default. Any production testing happens only inside a signed test authorization with agreed windows, load ceilings and a stop procedure.</p>
+          </details>
+          <details>
+            <summary>Which tools do you use?</summary>
+            <p>Whatever your team can maintain after we leave: k6 for JavaScript and TypeScript teams, Locust for Python, Gatling for JVM shops and JMeter when you need protocols beyond HTTP.</p>
+          </details>
+          <details>
+            <summary>Do we keep the test scripts?</summary>
+            <p>Yes. Scripts, test plans and dashboards are delivered in your repository, and you own the deliverables once the project is paid in full.</p>
+          </details>
+          <details>
+            <summary>How do payments work?</summary>
+            <p>Projects under $10,000 are billed 50% at signing and 50% on report delivery. Larger projects use 40/30/30 milestones. Retainers are billed monthly in advance.</p>
+          </details>
+          <details>
+            <summary>What do you need from us?</summary>
+            <p>A production-like environment, access to your monitoring, a technical owner who can answer questions, and realistic test data. The Risk Assessment tells you quickly if anything is missing.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOK -->
+    <section class="book" id="book" aria-labelledby="book-title">
+      <div class="wrap">
+        <div class="book__head">
+          <p class="eyebrow eyebrow--light">Book</p>
+          <h2 id="book-title" class="h2">Pick a time. Get a straight answer.</h2>
+          <p class="book__sub">Tell us what is launching and when. You will leave the call knowing which package fits and what it will cost.</p>
+        </div>
+        <div class="book__options">
+          <a class="bookcard" href="#book" data-book>
+            <p class="bookcard__len mono">30 min · free</p>
+            <h3>Discovery call</h3>
+            <p>Your architecture, traffic and deadline. You get a recommended package and a fixed quote.</p>
+            <span class="bookcard__go">Choose a time <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="bookcard" href="#book" data-demo-book>
+            <p class="bookcard__len mono">20 min · free</p>
+            <h3>Live demo</h3>
+            <p>Walk through a real sample report, dashboards and handover scripts on screen.</p>
+            <span class="bookcard__go">Choose a time <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="bookcard" href="#book" data-book>
+            <p class="bookcard__len mono">3 to 5 days · $1,500</p>
+            <h3>Risk Assessment</h3>
+            <p>The fastest way to learn where you are exposed. Credited toward any package within 30 days.</p>
+            <span class="bookcard__go">Start here <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+        <p class="book__email" data-email-line hidden>Prefer email? <a href="#" data-email></a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p class="footer__word" aria-hidden="true">Horizon</p>
+      <div class="footer__row">
+        <p>Load, stress and spike testing for growing tech companies. Melbourne, Florida.</p>
+        <p>&copy; <span data-year>2026</span> Horizon</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+  <script src="./app.js" defer></script>
+<script data-pplx-inline-edit>
+(function () {
+  if (window === window.top) return;
+
+  const allowedParentOrigins = ["https://www.perplexity.ai","https://perplexity.ai","https://testing.perplexity.ai","https://staging.perplexity.ai","https://*.preview.i.perplexity.ai","http://perplexity.localhost","http://localhost:1420","http://127.0.0.1:1420","http://localhost:3000","http://127.0.0.1:3000","http://localhost:5173","http://127.0.0.1:5173"];
+  const MAX_FONT_BYTES = 500 * 1024;
+  const MAX_TOTAL_FONT_BYTES = 2 * 1024 * 1024;
+  const DEFAULT_LINE_HEIGHT = 16;
+  let scrollForwarding = false;
+  let scrollRaf = 0;
+  let trustedTopOrigin = null;
+
+  // Allow entries like "https://*.preview.i.perplexity.ai" — the wildcard
+  // matches a single DNS label (no dots), so "https://*.foo" cannot stretch
+  // across multiple labels.
+  function matchesAllowedOrigin(origin) {
+    if (!origin) return false;
+    for (const entry of allowedParentOrigins) {
+      if (!entry.includes("*")) {
+        if (entry === origin) return true;
+        continue;
+      }
+      const pattern = new RegExp(
+        "^" +
+          entry.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*/g, "[^.]+") +
+          "$",
+      );
+      if (pattern.test(origin)) return true;
+    }
+    return false;
+  }
+
+  // Trust decision: when the sender is same-origin-visible (event.origin is a
+  // real origin like https://www.perplexity.ai) we trust event.origin directly.
+  // When event.origin is "null" (opaque broker srcdoc), we fall back to the
+  // broker's stamped `parentOrigin` to identify the top window. The fallback
+  // is claim-only — we rely on the browser's native `targetOrigin` enforcement
+  // on the response path (see postToTrustedTop) to ensure replies can't be
+  // delivered to anyone but the actual top window of that claimed origin.
+  function getTrustedParentOrigin(event) {
+    const forwardedParentOrigin =
+      typeof event.data.parentOrigin === "string" ? event.data.parentOrigin : null;
+    const parentOrigin = event.origin === "null" ? forwardedParentOrigin : event.origin;
+    return matchesAllowedOrigin(parentOrigin) ? parentOrigin : null;
+  }
+
+  // All responses go to window.top with targetOrigin = the allowlisted origin.
+  // An attacker that iframes us inside their own null-origin broker can claim
+  // any parentOrigin they like, but the browser will drop the reply whenever
+  // the real top's origin doesn't match — so the screenshot never leaves.
+  function postToTrustedTop(message) {
+    if (!trustedTopOrigin) return;
+    try {
+      window.top.postMessage(message, trustedTopOrigin);
+    } catch (_error) {}
+  }
+
+  const PICK_CAPABILITIES = ["pick"];
+  const PICK_CHAIN_LENGTH = 4;
+  const PICK_MAX_TEXT_CHARS = 120;
+  const PICK_MAX_HTML_CHARS = 300;
+
+  function truncate(value, maxChars) {
+    return value.length > maxChars ? value.slice(0, maxChars - 1) + "…" : value;
+  }
+
+  function isPickableElement(element) {
+    return (
+      element instanceof Element &&
+      element !== document.documentElement &&
+      element !== document.body
+    );
+  }
+
+  function resolvePickTarget(x, y) {
+    if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
+    const element = document.elementFromPoint(x, y);
+    return isPickableElement(element) ? element.closest("svg") || element : null;
+  }
+
+  function pickLabel(element) {
+    if (element.id) return element.localName + "#" + element.id;
+    return [element.localName].concat(Array.from(element.classList).slice(0, 2)).join(".");
+  }
+
+  // Only attributes that help find the element in source. data-* values and URL
+  // query strings or fragments can carry tokens.
+  const PICK_ATTRIBUTES = new Set([
+    "id",
+    "class",
+    "name",
+    "type",
+    "role",
+    "alt",
+    "aria-label",
+    "href",
+    "src",
+  ]);
+
+  function pickAttributeValue(attribute) {
+    return attribute.name === "href" || attribute.name === "src"
+      ? attribute.value.split(/[?#]/)[0]
+      : attribute.value;
+  }
+
+  function describePickElement(element) {
+    const chain = [];
+    for (
+      let current = element;
+      isPickableElement(current) && chain.length < PICK_CHAIN_LENGTH;
+      current = current.parentElement
+    ) {
+      chain.unshift(current);
+    }
+    const attributes = Array.from(element.attributes)
+      .filter((attribute) => PICK_ATTRIBUTES.has(attribute.name))
+      .map((attribute) => ` ${attribute.name}="${pickAttributeValue(attribute).replace(/"/g, "&quot;")}"`)
+      .join("");
+    const text = (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim();
+    return {
+      chain: chain.map(pickLabel),
+      html: truncate(`<${element.localName}${attributes}>`, PICK_MAX_HTML_CHARS),
+      text: text ? truncate(text, PICK_MAX_TEXT_CHARS) : undefined,
+    };
+  }
+
+  // Hover asks once per frame, and innerText on a large section forces layout,
+  // so only the rect is re-read while the pointer stays on the same element.
+  // Clicks ask for fresh details since the page may have changed the element.
+  let lastPick = null;
+
+  function describePickTarget(element, fresh) {
+    if (fresh || lastPick?.element !== element) {
+      lastPick = { element, details: describePickElement(element) };
+    }
+    const rect = element.getBoundingClientRect();
+    return {
+      rect: { x: rect.left, y: rect.top, width: rect.width, height: rect.height },
+      ...lastPick.details,
+    };
+  }
+
+  function inlineAll(original, clone) {
+    if (original.nodeType !== 1 || clone.nodeType !== 1) return;
+
+    try {
+      const computedStyle = getComputedStyle(original);
+      // cssText on a computed style is the serialized declaration in modern
+      // Chromium/Safari — a single read beats enumerating ~400 longhand
+      // properties. Firefox returns "" here, so we fall back on empty.
+      const serialized = computedStyle.cssText;
+      if (serialized) {
+        clone.style.cssText = serialized;
+      } else {
+        const parts = new Array(computedStyle.length);
+        for (let index = 0; index < computedStyle.length; index += 1) {
+          const property = computedStyle[index];
+          parts[index] = `${property}:${computedStyle.getPropertyValue(property)};`;
+        }
+        clone.style.cssText = parts.join("");
+      }
+    } catch (_error) {}
+
+    const originalChildren = original.children;
+    const clonedChildren = clone.children;
+    for (
+      let index = 0;
+      index < originalChildren.length && index < clonedChildren.length;
+      index += 1
+    ) {
+      inlineAll(originalChildren[index], clonedChildren[index]);
+    }
+  }
+
+  function extractFontUrl(srcValue) {
+    const matches = [
+      ...srcValue.matchAll(
+        /url\(["']?([^"')]+)["']?\)(?:\s*format\(["']?([^"')]+)["']?\))?/gi,
+      ),
+    ];
+    if (matches.length === 0) return null;
+    const woff2 = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff2"));
+    if (woff2) return woff2[1];
+    const woff = matches.find((m) => m[2] && m[2].toLowerCase().includes("woff"));
+    if (woff) return woff[1];
+    return matches[0][1];
+  }
+
+  // Cache resolved font URL -> data URI across captures. Fonts on a page
+  // essentially never change, and a batch run emits multiple captures back to
+  // back — without this we'd refetch + re-base64 every time.
+  const fontDataUriCache = new Map();
+  const SRC_DECLARATION_RE = /src\s*:\s*[^;}]+/i;
+
+  async function fetchAsDataUri(url) {
+    if (fontDataUriCache.has(url)) return fontDataUriCache.get(url);
+    let dataUri = null;
+    try {
+      const response = await fetch(url, { mode: "cors", credentials: "omit" });
+      if (response.ok) {
+        const blob = await response.blob();
+        if (blob.size <= MAX_FONT_BYTES) {
+          dataUri = await new Promise((resolve) => {
+            const reader = new FileReader();
+            reader.onloadend = () =>
+              resolve(typeof reader.result === "string" ? reader.result : null);
+            reader.onerror = () => resolve(null);
+            reader.readAsDataURL(blob);
+          });
+        }
+      }
+    } catch (_error) {
+      dataUri = null;
+    }
+    fontDataUriCache.set(url, dataUri);
+    return dataUri;
+  }
+
+  function collectFontFaceRuleTexts() {
+    const rules = [];
+    for (const sheet of document.styleSheets) {
+      let cssRules;
+      try {
+        cssRules = sheet.cssRules;
+      } catch (_error) {
+        continue;
+      }
+      if (!cssRules) continue;
+      for (const rule of cssRules) {
+        const cssText = rule.cssText || "";
+        if (cssText.startsWith("@font-face")) rules.push(cssText);
+      }
+    }
+    return rules;
+  }
+
+  async function buildInlinedFontCss() {
+    const ruleTexts = collectFontFaceRuleTexts();
+    if (ruleTexts.length === 0) return null;
+
+    const resolved = ruleTexts.map((cssText) => {
+      if (!SRC_DECLARATION_RE.test(cssText)) return null;
+      const srcMatch = cssText.match(/src\s*:\s*([^;}]+)[;}]/i);
+      if (!srcMatch) return null;
+      const url = extractFontUrl(srcMatch[1]);
+      if (!url) return null;
+      try {
+        return { cssText, url: new URL(url, document.baseURI).href };
+      } catch (_error) {
+        return null;
+      }
+    });
+
+    const dataUris = await Promise.all(
+      resolved.map((entry) => (entry ? fetchAsDataUri(entry.url) : Promise.resolve(null))),
+    );
+
+    const inlined = [];
+    let totalBytes = 0;
+    for (let index = 0; index < resolved.length; index += 1) {
+      const entry = resolved[index];
+      const dataUri = dataUris[index];
+      if (!entry || !dataUri) continue;
+      const approxBytes = dataUri.length * 0.75;
+      if (totalBytes + approxBytes > MAX_TOTAL_FONT_BYTES) break;
+      totalBytes += approxBytes;
+      inlined.push(entry.cssText.replace(SRC_DECLARATION_RE, `src: url("${dataUri}")`));
+    }
+    return inlined.length > 0 ? inlined.join("\n") : null;
+  }
+
+  function stripExternal(clone) {
+    const images = clone.querySelectorAll("img");
+    for (let index = 0; index < images.length; index += 1) {
+      const src = images[index].getAttribute("src");
+      if (src && !src.startsWith("data:")) images[index].removeAttribute("src");
+    }
+
+    const elements = clone.querySelectorAll("*");
+    for (let index = 0; index < elements.length; index += 1) {
+      const style = elements[index].style.cssText;
+      if (style && style.includes("url(")) {
+        elements[index].style.cssText = style.replace(
+          /url\(["']?(?!data:)[^)"']*["']?\)/gi,
+          "none",
+        );
+      }
+    }
+  }
+
+  function emitScroll() {
+    scrollRaf = 0;
+    if (!scrollForwarding) return;
+    postToTrustedTop({
+      type: "INLINE_EDIT_SCROLL",
+      scrollX: window.scrollX,
+      scrollY: window.scrollY,
+      capabilities: PICK_CAPABILITIES,
+    });
+  }
+
+  window.addEventListener(
+    "scroll",
+    function () {
+      if (!scrollForwarding || scrollRaf) return;
+      scrollRaf = requestAnimationFrame(emitScroll);
+    },
+    { passive: true, capture: true },
+  );
+
+  async function handleCaptureRequest(event) {
+    const requestId = event.data.requestId;
+    const scrollX = window.scrollX;
+    const scrollY = window.scrollY;
+    const width = window.innerWidth;
+    const height = window.innerHeight;
+
+    function postResult(dataUrl) {
+      postToTrustedTop({
+        type: "INLINE_EDIT_SCREENSHOT_RESULT",
+        requestId,
+        dataUrl,
+        scrollX,
+        scrollY,
+      });
+    }
+
+    try {
+      // Wait for any pending web fonts to resolve so both inline metrics and
+      // the @font-face inlining below see the same loaded faces.
+      if (document.fonts && document.fonts.ready) {
+        try {
+          await document.fonts.ready;
+        } catch (_error) {}
+      }
+
+      const clone = document.documentElement.cloneNode(true);
+      inlineAll(document.documentElement, clone);
+
+      const removedNodes = clone.querySelectorAll("script,link[rel=\"stylesheet\"],style");
+      for (let index = 0; index < removedNodes.length; index += 1) {
+        removedNodes[index].remove();
+      }
+
+      stripExternal(clone);
+
+      // Re-embed web fonts as data-URI @font-face rules so the SVG rasterizer
+      // can resolve them — external font URLs aren't fetched during
+      // foreignObject rendering, which would otherwise force a fallback face
+      // and change text metrics.
+      const inlinedFontCss = await buildInlinedFontCss();
+      if (inlinedFontCss) {
+        const styleEl = document.createElement("style");
+        styleEl.textContent = inlinedFontCss;
+        const head = clone.querySelector("head");
+        if (head) head.appendChild(styleEl);
+        else clone.insertBefore(styleEl, clone.firstChild);
+      }
+
+      const html = new XMLSerializer().serializeToString(clone);
+      const svg =
+        `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">` +
+        '<foreignObject width="100%" height="100%">' +
+        `<div xmlns="http://www.w3.org/1999/xhtml" style="width:${width}px;height:${height}px;overflow:hidden">` +
+        `<div style="position:relative;left:-${scrollX}px;top:-${scrollY}px">` +
+        html +
+        "</div></div></foreignObject></svg>";
+      const svgUrl = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`;
+      const image = new Image();
+      image.onload = function () {
+        const canvas = document.createElement("canvas");
+        canvas.width = width;
+        canvas.height = height;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        postResult(canvas.toDataURL("image/png"));
+      };
+      image.onerror = function () {
+        postResult(null);
+      };
+      image.src = svgUrl;
+    } catch (_error) {
+      postResult(null);
+    }
+  }
+
+  window.addEventListener("message", function (event) {
+    if (!event.data) return;
+    // Only accept messages from the direct parent frame. Blocks sibling /
+    // unrelated-window postMessage senders that could otherwise reach us.
+    if (event.source !== window.parent) return;
+
+    const trustedParentOrigin = getTrustedParentOrigin(event);
+    if (!trustedParentOrigin) return;
+    trustedTopOrigin = trustedParentOrigin;
+
+    if (event.data.type === "INLINE_EDIT_PICK") {
+      const element = resolvePickTarget(event.data.x, event.data.y);
+      postToTrustedTop({
+        type: "INLINE_EDIT_PICK_RESULT",
+        seq: event.data.seq,
+        target: element ? describePickTarget(element, event.data.fresh === true) : null,
+      });
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_START") {
+      scrollForwarding = true;
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_STOP") {
+      scrollForwarding = false;
+      if (scrollRaf) cancelAnimationFrame(scrollRaf);
+      scrollRaf = 0;
+      return;
+    }
+
+    if (event.data.type === "INLINE_EDIT_SCROLL_BY") {
+      const { deltaX, deltaY, deltaMode } = event.data;
+      if (!scrollForwarding || !Number.isFinite(deltaX) || !Number.isFinite(deltaY)) return;
+      if (deltaMode !== 0 && deltaMode !== 1 && deltaMode !== 2) return;
+      const lineHeight =
+        parseFloat(getComputedStyle(document.documentElement).lineHeight) || DEFAULT_LINE_HEIGHT;
+      const scaleX = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerWidth : 1;
+      const scaleY = deltaMode === 1 ? lineHeight : deltaMode === 2 ? window.innerHeight : 1;
+      // The selection overlay receives the wheel event instead of this iframe.
+      // Instant scrolling preserves trackpad deltas even on smooth-scroll sites.
+      window.scrollBy({ left: deltaX * scaleX, top: deltaY * scaleY, behavior: "instant" });
+      emitScroll();
+      return;
+    }
+
+    if (event.data.type !== "INLINE_EDIT_CAPTURE_REQUEST") return;
+
+    handleCaptureRequest(event);
+  });
+})();
+
+
+</script></body>
+</html>
